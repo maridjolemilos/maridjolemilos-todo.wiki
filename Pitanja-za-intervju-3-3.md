@@ -1,4 +1,3 @@
-
 SOLID 
 Opisuje pet dizajn principa koji teze da ucine dizajn softvera razumljivijim, fleksibilnijim i laksim za odrzavanje. 1.Single responsibility - klasa treba da sluzi samo za jednu stvar, 2.Open/Closed - otvoreno za razvoj, zatvoreno za modifikaciju, 3.Liskov substition - objekti trebaju biti zamenljivi sa njihovim podtipovima a da program i dalje ispravno funkcionise?, 4.Interface segregation - bolje vise specificnih interfejsa nego jedan opsti, 5.Dependency inversion - zavisnost od apstrakcija a ne od konkretnih stvari.
 
@@ -13,9 +12,17 @@ PROCEDURALNO - blokovi naredbi i procedura koji se pozivaju i zatim izvrsavaju. 
 
 
 abstract class vs interface
+Moze se implementirati vise interfejsa istovremeno ali naslediti samo jedna klasa.
+Apstraktnoj klasi je dozvoljeno da sadrzi neapstraktne metode, konstruktore, instantne initializere? i instancne varijable i clanove koji nisu public.
+Apstraktne klase mogu biti nesto brze.
+
 virtual method
 static method vs instance method
+
 method overload vs override
+Overload - mogucnost kreiranja vise metoda istog imena ali sa razlicitim primenama.
+Override - mogucnost da subklasa prosledi metod koji je dodeljen natklasi.
+
 design patterns (singleton, factory, decorator)
 Sta je to unit testing?
 Sta je to Continuous Integration / Continuous Delivery? Kako se unit testing uklapa u CI/CD?

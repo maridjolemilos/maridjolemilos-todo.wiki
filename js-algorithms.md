@@ -1,4 +1,43 @@
-Fizz Buzz
+- min/max of two numbers
+- is positive/negative number
+- sum of numbers array
+- min/max of numbers array
+- bubble sort
+- min/max of numbers array using sort
+- swap two numbers
+- swap two numbers without using third variable
+- string to integer conversion
+- string reversal
+- string reversal in place
+- check if string is a palindrome
+- check if string is an anagram
+- binary search
+- word counter (count number of words in a file)
+- fizz-buzz
+```function fizzBuzz(){
+  var num = 0;
+  for(var i = 0; i<=100; i++){
+    if(i%3 === 0){
+      num = 'Fizz'
+    } else if (i%5 === 0){
+        num = 'Buzz'
+      } else {
+        num = i;
+      }
+      console.log(num)
+    }
+}
+
+fizzBuzz()```
+- custom implementation of linked list
+- custom implementation of stack
+- linked list vs array
+- Euclidean algorithm
+- Fibonacci numbers
+- Sta je to algorithm complexity?
+
+
+
 ```function fizzBuzz(){
   var num = 0;
   for(var i = 0; i<=100; i++){

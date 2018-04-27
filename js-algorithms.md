@@ -11,6 +11,15 @@ function min(a, b){
 min(2,1) 
 ```
 - is positive/negative number
+```
+function isPositive(n){
+  if(n>0){   
+    return 'positive'
+  } return 'negative'
+}
+
+isPositive(-1)
+```
 - sum of numbers array
 - min/max of numbers array
 - bubble sort

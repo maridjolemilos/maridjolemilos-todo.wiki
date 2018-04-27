@@ -21,6 +21,17 @@ function isPositive(n){
 isPositive(-1)
 ```
 - sum of numbers array
+```
+function sum(arr){
+  var s = 0;
+  for (var i = 0; i<arr.length; i++){
+    s += arr[i]
+  }
+  return s
+}
+
+sum([1,2,3,4,5])
+```
 - min/max of numbers array
 - bubble sort
 - min/max of numbers array using sort

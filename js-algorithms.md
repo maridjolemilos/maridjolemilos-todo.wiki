@@ -29,7 +29,8 @@ function fizzBuzz(){
     }
 }
 
-fizzBuzz()```
+fizzBuzz()
+```
 - custom implementation of linked list
 - custom implementation of stack
 - linked list vs array
@@ -41,4 +42,3 @@ fizzBuzz()```
 
 
 
-fizzBuzz()```

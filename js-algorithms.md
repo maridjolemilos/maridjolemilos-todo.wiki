@@ -33,6 +33,19 @@ function sum(arr){
 sum([1,2,3,4,5])
 ```
 - min/max of numbers array
+```
+function minOfArray(arr){
+  var s = arr[0]
+  for (var i = 0; i<arr.length; i++){
+    if (s > arr[i]){
+      s = arr[i]
+    }
+  }
+  return s
+}
+
+minOfArray([3,2,5,8])
+```
 - bubble sort
 - min/max of numbers array using sort
 - swap two numbers

@@ -1,14 +1,14 @@
 - min/max of two numbers
 ```
 function min(a, b){
-  if(a<b){
+  if(a<b){         //za max samo promeniti < u >
     console.log(a)
   } else {
     console.log(b)
   }
 }
 
-min(2,1)
+min(2,1) 
 ```
 - is positive/negative number
 - sum of numbers array

@@ -17,6 +17,8 @@ Apstraktnoj klasi je dozvoljeno da sadrzi neapstraktne metode, konstruktore, ins
 Apstraktne klase mogu biti nesto brze.
 
 - virtual method
+
+A virtual method is a declared class method that allows overriding by a method with the same derived class signature. Virtual methods are tools used to implement the polymorphism feature of an object-oriented language, such as C#. When a virtual object instance method is invoked, the method to be called is determined based on the object's runtime type, which is usually that of the most derived class.
 - static method vs instance method
 
 - method overload vs override

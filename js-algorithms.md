@@ -210,11 +210,11 @@ function Fibonacci(number) {
     Fibonacci(10)  
 ```
 - Sta je to algorithm complexity?
-```
+
 Danas se reč algoritam često vezuje za pojam računarstva, mada uopšteno algoritam možemo smatrati kao uputstvo kako rešiti neki zadatak ili problem. Algoritmi se mogu porediti po svojoj efikasnosti, brzini ili kompleksnosti. Da bi se od više mogućih algoritama odredio najbolji obično je potrebno oceniti dve veličine:
 Vremenska složenost - količina potrošenog vremena procesora
 Prostorna složenost - količina zauzete memorije
-```
+
 
 
 

@@ -120,6 +120,17 @@ console.log(reversed);
 reverse1("hello");
 ```
 - string reversal in place
+```
+function reverse2(str) {
+var reversed=[];
+for (var i=str.length-1; i>=0; i--){
+ reversed.push(str[i]);
+}
+console.log(reversed);
+}
+reverse2("hello");
+```
+
 - check if string is a palindrome
 ```
 function palyndrome(word) {
